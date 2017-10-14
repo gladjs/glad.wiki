@@ -7,7 +7,7 @@ let moment  = require('moment');
 let utcDate = new Glad.Date(moment);
 let pstDate = new Glad.Date(moment, -8);
 ```
-When creating an inistance of Glad.Date, the first argument is moment, and the 2nd is the offset to use. All methods return a Javascript Date Object.
+When creating an instance of Glad.Date, the first argument is moment, and the 2nd is the offset to use. All methods return a Javascript Date Object.
 
 Also assume that the current Date is January 1st 1970 12:00am
 
