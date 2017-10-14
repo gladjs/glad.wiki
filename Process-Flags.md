@@ -1,3 +1,5 @@
+Process flags enable a few features such as overriding values in the config file or spinning up a server that only handles a resource. 
+
 #### Only
 
  `--only=[controller|controllers,controllers]`
