@@ -10,6 +10,25 @@ well organized and easy to learn without sacrificing flexibility.
 Whether you are building a blogging platform, a banking application, 
 or a multiplayer real-time gaming platform, Glad is an excellent choice.
 
+* ### Main features.
+  - REST-MC or MVC Workflow
+  - Endpoint access policies
+  - Class based controllers
+  - Intuitive routing with route based body parsing and policies
+  - Socket.io integration & Websocket routing with route based policies available
+  - Built in session management
+  - LRU/LFU controller action caching
+  - General caching
+  - Sane project directory structure
+  - Works with any database
+  - High test coverage
+  - Leverages the Express ecosystem so you can too.
+  - REST endpoint generation with Glad CLI
+  - Utilities such as tokenization, number conversions, object tools, array tools, date tools and other various utilities.
+  - Console Access to the server process with Glad CLI
+
+  
+
 * ### Composition
 
   Glad is a Node JS framework that leverages the power and reliability of the open source community. Glad is built on top of Express. Glad uses Redis for caching and Socket.io for setting up websockets.
