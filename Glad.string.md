@@ -124,7 +124,12 @@ Assume `string === Glad.string` for the examples below.
 
 	Capitalizes letters at the beginning of a string, and after periods.
 
-** fig s1 ** - Supported Latin Chars
+<br>
+<br>
+<br>
+<br>
+
+fig s1 - Supported Latin Chars
 ```
 'À' => 'A'
 'Á' => 'A'
