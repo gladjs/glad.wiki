@@ -1,5 +1,56 @@
 Each request creates a new instance of your controller. Your controller should always extend the **GladController**.
 
+#### Here's what a controller looks like
+```
+/**
+ * ReviewController is a controller for the Review resource.
+ *
+ * @module controllers/review
+ * @version 0.0.1
+ */
+
+const {imports} = Glad;
+const Review = imports("reviewModel");
+
+class ReviewController extends Glad.Controller {
+
+  Get () {
+    Review.find()
+      .then(reviews => this.res.json(reviews))
+      .catch(err => this.error(err));
+  }
+
+  FindOne () {
+    Review.findOne({ _id: this.params.id})
+      .then(review => this.res.json(review))
+      .catch(err => this.error(err));
+  }
+
+  Post () {
+    new Review(this.body)
+      .then(review => this.res.status(201).json(review))
+      .catch(err => this.error(err));
+  }
+
+  Put () {
+    Review.findOneAndUpdate({_id: this.params.id}, this.body)
+      .then(review => this.res.json(review))
+      .catch(err => this.error(err));
+  }
+
+  Delete () {
+    Review.findOne({_id: this.params.id}).remove()
+      .then(() => this.res.status(204).send())
+      .catch(err => this.error(err));
+  }
+
+}
+
+module.exports = ReviewController;
+
+```
+
+
 Methods / Objects available using `this` from within an action.
 
 | method / object | Short Description |
