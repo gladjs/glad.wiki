@@ -51,7 +51,7 @@ or a multiplayer real-time gaming platform, Glad is an excellent choice.
   <img alt="Neo4j" src="https://go.neo4j.com/rs/710-RRC-335/images/neo4j_logo_globe.png" height="80px">
   <br> 
 
-# Security
+# Authorization made simple
 
 Authorization rules are baked right into the framework. With Glad's router implementation you decide who is allowed access to any endpoint directly on the router level. This turns out to be a great improvement for both security reasons, and developer ergonomics. On the route, you simply give it the name of the policy you want to apply, and Glad will worry about the rest. Defining a policy is very simple. For more info on policies check out the section on policies.
 
