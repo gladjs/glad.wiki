@@ -1,5 +1,3 @@
-# The Controller
-
 Each request creates a new instance of your controller. Your controller should always extend the **GladController**.
 
 Methods / Objects available using `this` from within an action.
