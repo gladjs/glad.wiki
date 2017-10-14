@@ -1,0 +1,1 @@
+Running `DEBUG=glad* node index.js` will log most of the Glad.js internals.
