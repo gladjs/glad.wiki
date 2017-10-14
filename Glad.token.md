@@ -8,7 +8,7 @@ const { generate, create, timeCoded, timeDecoded } = Glad.token;
 
 The probability is extremely low that duplicate tokens will be created if you are generating long enough tokens. However, it can happen.
 
-Uniqueness is not built in. It's up to you to ensure uniqueness. If uniqueness is crucial to your use case, please use something more robust or add to the token using unique things such as a database record id.
+Uniqueness is not built in. It's up to you to ensure uniqueness. If uniqueness is crucial to your use case, You'll need to append/prepend a unique identifier such as database record id or similar.
 
 **Radix**
 
