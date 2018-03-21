@@ -1,5 +1,3 @@
-# Envrironment
-
 ### Set the environment
 
 Create an environment variable on your machine called `GLAD_ENV` OR `NODE_ENV`.
