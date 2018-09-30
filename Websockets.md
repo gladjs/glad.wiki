@@ -1,4 +1,4 @@
-<img src="https://socket.io/assets/img/logo.svg" height="35px">
+<img src="https://socket.io/css/images/logo.svg" height="35px">
 
 Glad comes with full support for websockets and an intuitive convention in dealing with it.
 
