@@ -68,6 +68,7 @@ Methods / Objects available using `this` from within an action.
 | deepPermit | A method that removes non-whitelisted objects. Nested Objects are allowed. |
 | permitted | Boolean, has this action called permit. This may be useful to enforce permitting. |
 | render | Renders a view. |
+| socketIO | The initialized socketIO library |
 
 ## Methods / Objects in detail
 
